@@ -8,7 +8,7 @@ body {
     font-size: 16px;
 }
 
-.mainBg {
+.blogBg {
     background-color: hsl(47, 88%, 63%);
     height: 100vh;
 }
@@ -21,7 +21,7 @@ body {
     height: 100vh;
 }
 
-.customcard {
+.blog-card {
     display: flex;
     flex-direction: column;
     background-color : #fff;
@@ -30,12 +30,12 @@ body {
     box-shadow: 10px 10px hsl(0, 0%, 7%);
 }
 
-.customcard > img{
+.blog-card > img{
     width: 100%;
     height: auto;
 }
 
-.avatarsection {
+.blog_avatar_contdiv {
     display: flex;
     align-items: center;
     gap: 15px
@@ -66,28 +66,28 @@ body {
     font-size: 0.8rem;
 }
 
-.headMain{
+.blog_main_Head{
     margin: 0;
     font-size: 1.5rem;
     font-weight: 800;
 }
 
-.subHead{
+.blog_subHead{
     font-size: 1.2rem;
     font-weight: 800;
 }
 
-.contsmalltxt{
+.blog_sml_cont_txt{
     color: hsl(0, 0%, 7%);
     font-size: 0.9rem;
 }
 
-.txtContentMain{
+.blog_cont_txt{
     color: hsl(0, 0%, 42%);
 }
 
 @media screen and (min-width:500px) {
-    .customcard {
+    .blog-card {
         max-width: 400px;
     }
 }
