@@ -37,7 +37,7 @@
 
 ## Links
 
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [Click here]([https://your-live-site-url.com](https://devrathul.github.io/Blog-preview-card/))
 
 # My process
 
